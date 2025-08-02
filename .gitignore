@@ -1,0 +1,27 @@
+# Compilados Java
+*.class
+bin/
+target/
+
+# Logs
+logs/*.log
+
+# IDE
+.vscode/
+.idea/
+*.iml
+
+# Sistema
+.DS_Store
+Thumbs.db
+
+# Backup e temporários
+*.bak
+*.tmp
+*~
+
+# Configurações locais (opcional)
+database/config.properties.local
+
+# JVM crash logs
+hs_err_pid*
